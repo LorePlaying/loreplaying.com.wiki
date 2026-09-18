@@ -1,5 +1,3 @@
-# Terminology & Dictionary
-
 ## Lore Playing
 
 Terms and abbreviations specific to Lore Playing.
